@@ -1,0 +1,35 @@
+{
+  "version": "1.0.0",
+  "notes": "Deterministic scoring weights and evidence sufficiency rules. Valid HTTPS contributes 0 reduction. Young domains alone cannot trigger HIGH_RISK.",
+  "classifications": {
+    "LOW_OBSERVED_RISK": { "min": 0, "max": 24 },
+    "SUSPICIOUS": { "min": 25, "max": 64 },
+    "HIGH_RISK": { "min": 65, "max": 100 }
+  },
+  "evidence_sufficiency": {
+    "minimum_coverage_weight": 0.40,
+    "pillar_weights": {
+      "url_structure": 0.15,
+      "http_redirects": 0.30,
+      "dns": 0.20,
+      "tls": 0.10,
+      "rdap": 0.10,
+      "threat_intel": 0.15
+    }
+  },
+  "signal_weights": {
+    "CONFIRMED_THREAT_MATCH": 70,
+    "EMBEDDED_CREDENTIALS": 35,
+    "SUSPICIOUS_REDIRECT_BEHAVIOR": 25,
+    "LOOKALIKE_DOMAIN": 25,
+    "URL_OBFUSCATION": 15,
+    "IP_ADDRESS_HOST": 15,
+    "PUNYCODE_IDN": 12,
+    "UNUSUAL_PORT": 12,
+    "RECENTLY_REGISTERED_DOMAIN": 10,
+    "EXCESSIVE_SUBDOMAINS": 10,
+    "UNUSUALLY_LONG_URL": 8,
+    "SUSPICIOUS_QUERY_PARAMS": 8,
+    "KNOWN_SHORTENER": 4
+  }
+}

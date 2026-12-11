@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "description": "Recognized URL shortener domains investigated via redirect engine rather than treated as inherently malicious.",
+  "domains": [
+    "bit.ly",
+    "tinyurl.com",
+    "t.co",
+    "is.gd",
+    "v.gd",
+    "ow.ly",
+    "buff.ly",
+    "rebrand.ly",
+    "shorturl.at",
+    "cutt.ly",
+    "rb.gy",
+    "tiny.cc",
+    "lnkd.in",
+    "goo.gl",
+    "youtu.be",
+    "amzn.to",
+    "s.id",
+    "cli.re"
+  ]
+}

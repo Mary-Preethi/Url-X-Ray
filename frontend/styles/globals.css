@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --xray-obsidian: #111416;
+  --xray-cool-silver: #E5E8E7;
+  --xray-phosphor-lime: #C7F05A;
+  --xray-graphite: #737C80;
+  --xray-chalk: #F4F5F2;
+  --xray-threat-red: #E34C45;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-inter), sans-serif;
+    background-color: var(--xray-chalk);
+    color: var(--xray-obsidian);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--xray-phosphor-lime);
+    outline-offset: 2px;
+  }
+}
+
+.optical-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(17, 20, 22, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 20, 22, 0.05) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.optical-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(229, 232, 231, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(229, 232, 231, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.scan-hairline-light {
+  border-color: rgba(17, 20, 22, 0.14);
+}
+
+.scan-hairline-dark {
+  border-color: rgba(229, 232, 231, 0.14);
+}
