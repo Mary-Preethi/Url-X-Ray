@@ -27,3 +27,8 @@ Thumbs.db
 # Local test databases
 *.db
 *.sqlite3
+
+# SQLite database files
+*.db-shm
+*.db-wal
+*.db-journal
